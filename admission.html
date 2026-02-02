@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Engineering Admission Form</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e8eaf6;
+      padding: 20px;
+    }
+
+    .form-container {
+      max-width: 700px;
+      margin: auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #3f51b5;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="date"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 10px;
+    }
+
+    .form-actions {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      background-color: #3f51b5;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+      background-color: #303f9f;
+    }
+  </style>
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        
+                    <li class="nav-item">
+                        <a class="nav-link"  href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="aboutbit.html">About BIT</a> 
+                    </li>
+                   
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="admission.html">Admission</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="contactus.html">ContactUs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sports.html">Sports</a>
+                    </li>
+                </ul>
+                </div>
+                </div>
+            </nav>
+
+  <div class="form-container">
+    <h2>Engineering Admission Form</h2>
+    <form action="submit_engineering_form.php" method="POST">
+      
+      <!-- Personal Details -->
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" required>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="Male" required> <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female"> <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other"> <label for="other">Other</label>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Mobile Number:</label>
+      <input type="text" id="phone" name="phone" required>
+
+      <label for="address">Permanent Address:</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <!-- Academic Details -->
+      <label for="board">10+2 Board Name:</label>
+      <input type="text" id="board" name="board" required>
+
+      <label for="school">School Name:</label>
+      <input type="text" id="school" name="school" required>
+
+      <label for="marks">Marks Obtained in PCM (%):</label>
+      <input type="number" id="marks" name="marks" min="0" max="100" step="0.1" required>
+
+      <label for="jee">JEE Rank (if applicable):</label>
+      <input type="number" id="jee" name="jee">
+
+      <!-- Course Selection -->
+      <label for="branch">Preferred Engineering Branch:</label>
+      <select id="branch" name="branch" required>
+        <option value="">-- Select Branch --</option>
+        <option value="CSE">Computer Science & Engineering</option>
+        <option value="ECE">Electronics & Communication Engineering</option>
+        <option value="EEE">Electrical & Electronics Engineering</option>
+        <option value="ME">Mechanical Engineering</option>
+        <option value="CE">Civil Engineering</option>
+        <option value="IT">Information Technology</option>
+      </select>
+
+      <!-- Declaration -->
+      <label>
+        <input type="checkbox" name="declaration" required>
+        I hereby declare that the information provided above is true to the best of my knowledge.
+      </label>
+
+      <!-- Buttons -->
+      <div class="form-actions">
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Reset Form">
+      </div>
+
+    </form>
+  </div>
+
+</body>
+</html>

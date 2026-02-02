@@ -1,0 +1,14 @@
+div.gallery{
+    margin:5px;
+    border: 1px solid blue;
+    width:30%;
+    float:left;
+}
+div.gallery img{
+    width: 100%;
+    height: auto;
+}
+.gallery:hover{
+    border: 1px solid green;
+    background-color: plum;
+}
